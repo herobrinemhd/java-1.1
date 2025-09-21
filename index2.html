@@ -1,0 +1,28 @@
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>Multiply Array Elements</title>
+</head>
+<body>
+
+  <p>Multiply every element in the array with 10:</p>
+  <p id="product_value"></p>
+
+  <script>
+    // Original array
+    var numbers = [28, 6, 19, 95];
+
+    // Function to multiply each number by 10
+    function myFunction(num) {
+      return num * 10;
+    }
+
+    // Create a new array with multiplied values
+    var newarray = numbers.map(myFunction);
+
+    // Display the new array in the paragraph with id="product_value"
+    document.getElementById("product_value").innerHTML = newarray;
+  </script>
+
+</body>
+</html>
